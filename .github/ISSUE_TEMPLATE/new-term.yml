@@ -8,9 +8,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for proposing a term. Please check the
+        Please check the
         [ToIP Main Glossary](https://glossary.trustoverip.org/#terms-and-definitions)
-        first — the answer determines how your proposal is handled
+        first: the answer determines how your proposal is handled
         (see [GOVERNANCE.md](../blob/main/GOVERNANCE.md)).
 
         **Normative scope separation** (GOVERNANCE.md): entries keep three
@@ -18,6 +18,9 @@ body:
         the Swiss Profiles (the only sources for swiyu statements), and
         eIDAS 2 / EU ARF (interoperability mapping only). Please say below
         which space each part of your proposal draws on.
+
+        Text in this repository follows the
+        [editorial policy](https://github.com/DIDAS-swiss/didas-glossary/blob/main/EDITORIAL_POLICY.md).
   - type: input
     id: term
     attributes:

@@ -31,6 +31,10 @@ the swiyu trust ecosystem, maintained by the DIDAS community.
   in [spec/eu-mapping.md](spec/eu-mapping.md), rendered as a section of the published glossary.
 - **Authoring conventions**: documented in the contribution guide at the end
   of the rendered glossary (`spec/outro.md`).
+- **Language and editorial policy**: [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md),
+  common to the DIDAS repositories, applies to term files, documentation,
+  issues, pull requests and comments. `python3 scripts/editorial_check.py
+  --changed origin/main` reports the patterns it lists in changed lines.
 - **Changelog**: notable changes are recorded in [changelog/](changelog/).
 
 ## Common commands

@@ -1,0 +1,25 @@
+# Reports the patterns from EDITORIAL_POLICY.md that can be found mechanically
+# (listed expressions, contrasts, em dashes, sharp s, American spellings) in the
+# lines a pull request adds or rewrites. The findings are warnings for the
+# editorial review; the check does not fail the run. See scripts/editorial_check.py.
+name: Editorial check
+
+on:
+  pull_request:
+    paths:
+      - "**.md"
+      - "**.yml"
+      - "**.yaml"
+
+permissions:
+  contents: read
+
+jobs:
+  editorial:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Editorial check of changed lines
+        run: python3 scripts/editorial_check.py --changed "origin/${{ github.base_ref }}"

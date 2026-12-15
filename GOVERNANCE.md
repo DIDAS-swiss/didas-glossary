@@ -7,7 +7,7 @@ recorded decision process.
 
 ## Principles
 
-1. **Issues are intake, the pull request is the governance artifact, merge to
+1. **Issues are intake, the pull request is the governance artefact, merge to
    `main` is the publication event.** Every decision is recorded in the issue
    and PR history.
 2. **The three-tier rule is the decision axis.** Every term ruling answers one
@@ -41,6 +41,10 @@ authority from one into another:
 | **ToIP Main Glossary** | The international reference vocabulary | The ToIP relation line (`[[tref:]]` / `[[xref:]]` / "no equivalent term") per the three-tier rule |
 | **Swiss law and the Swiss Profiles** (BGEID, swiyu specifications, Trust Protocol) | What is normative **in the swiyu ecosystem** | The only admissible source for swiyu-context statements, MUST/SHOULD/MAY wording included |
 | **eIDAS 2 / EU ARF** (Regulation (EU) 2024/1183, EUDI ARF) | The EU framework | Interoperability mapping only — a clearly labelled EU-side comparison (e.g. "Relation to eIDAS/ARF: …"), never a definition source for a swiyu term |
+
+[EDITORIAL_POLICY.md](EDITORIAL_POLICY.md), section 8, applies the same
+separation to all DIDAS repositories. For glossary entries the rules below are
+the more specific ones.
 
 Rules that follow:
 
@@ -87,7 +91,8 @@ Rules that follow:
    labels `needs-work` / `rejected` with reasons.
 3. **Drafting**: a term file is authored on a branch per the conventions in
    `spec/outro.md`; the PR carries `Closes #N`.
-4. **Review gates**: code-owner (editorial) approval is required; the
+4. **Review gates**: code-owner (editorial) approval is required and includes
+   a review against [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md); the
    `legal-review` label adds the legal reviewer as a second gate. Contested
    rulings escalate per the section below.
 5. **Publication**: merge to `main` re-renders and publishes the glossary.
