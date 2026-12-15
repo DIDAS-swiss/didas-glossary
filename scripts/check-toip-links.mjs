@@ -44,7 +44,16 @@
  *      link, a BGEID article or a Fedlex reference — because only Swiss law
  *      and the Swiss Profiles can carry swiyu statements
  *
- * Exit code 0 means all of these hold. Exit code 1 lists what does not.
+ * It also reports, without failing, two patterns that EDITORIAL_POLICY.md
+ * excludes (§2, §3) in the term files and the other spec/*.md pages:
+ *
+ *   8. an expression from the policy's list of prohibited expressions; the
+ *      policy allows one where it has a specific technical meaning, so the
+ *      editor decides
+ *   9. the letter ß, which Swiss standard German replaces with ss; a
+ *      quotation of a non-Swiss source may keep it
+ *
+ * Exit code 0 means checks 1 to 7 hold. Exit code 1 lists what does not.
  */
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -193,12 +202,49 @@ for (const { name, text } of files) {
   }
 }
 
+// Editorial notes (EDITORIAL_POLICY.md §2, §3). Reported, never fatal.
+const PROHIBITED = [
+  'seamless interoperability', 'robust ecosystem', 'transformative potential',
+  'unlock value', 'empower stakeholders', 'foster collaboration', 'pave the way',
+  'bridge the gap', 'navigate complexity', 'game-changing', 'groundbreaking',
+  'holistic approach', 'future-proof', 'at its core', 'in an increasingly digital world',
+  'a critical enabler', 'a fundamental building block', 'a paradigm shift',
+  'the cornerstone of trust',
+];
+const SPEC_DIR = join(ROOT, 'spec');
+const pages = [
+  ...files.map(({ name, text }) => ({ name, text })),
+  ...readdirSync(SPEC_DIR)
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => ({ name: `spec/${f}`, text: readFileSync(join(SPEC_DIR, f), 'utf8') })),
+];
+const editorialNotes = [];
+for (const { name, text } of pages) {
+  const lower = text.toLowerCase();
+  for (const phrase of PROHIBITED) {
+    if (lower.includes(phrase)) {
+      editorialNotes.push(`${name}: "${phrase}" is on the list of prohibited expressions ` +
+        `(EDITORIAL_POLICY.md §3); keep it only where it has a specific technical meaning`);
+    }
+  }
+  if (text.includes('ß')) {
+    editorialNotes.push(`${name}: contains "ß"; Swiss standard German uses "ss" ` +
+      `(EDITORIAL_POLICY.md §2), except in a quotation of a non-Swiss source`);
+  }
+}
+
 if (cache === null) {
   problems.push('output/xrefs-data.json is missing, so ToIP references could not be checked');
 }
 
 console.log(`${files.length} terms, ${withReference} with a ToIP relation line ` +
   `(${noEquivalent} recording no upstream equivalent)`);
+
+if (editorialNotes.length > 0) {
+  console.log();
+  console.log(`${editorialNotes.length} editorial note(s), not failing the check:`);
+  for (const note of editorialNotes) console.log(`  - ${note}`);
+}
 
 if (problems.length > 0) {
   console.log();

@@ -5,6 +5,14 @@ labels: ["glossary", "modification of term", "proposal"]
 assignees:
   - jonpetersathan
 body:
+  - type: markdown
+    attributes:
+      value: |
+        State the affected passage, the problem, the rationale and the proposed
+        wording, as set out in the [editorial policy](../blob/main/EDITORIAL_POLICY.md)
+        (`EDITORIAL_POLICY.md`, §12). Say whether the change is an editorial
+        correction or a change of meaning (see
+        [GOVERNANCE.md](../blob/main/GOVERNANCE.md), "Editorial policy").
   - type: input
     id: term
     attributes:
@@ -36,6 +44,17 @@ body:
         - "Yes — adds or changes a swiyu statement (Swiss Profile / Trust Protocol / BGEID section cited)"
         - "Yes — adds or changes an eIDAS 2 / EU ARF mapping line (labelled, classified, with does-not-imply)"
         - "Yes — the ToIP relation changes (tier ruling needed)"
+        - "Not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: editorial-impact
+    attributes:
+      label: Kind of change
+      description: Per GOVERNANCE.md, "Editorial policy". A change of meaning alters the definition, a normative statement, a mapping classification or a legal reading.
+      options:
+        - "Editorial correction (spelling, punctuation, formatting, sentence structure; meaning unchanged)"
+        - "Change of meaning"
         - "Not sure"
     validations:
       required: true

@@ -8,10 +8,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for proposing a term. Please check the
+        Check the
         [ToIP Main Glossary](https://glossary.trustoverip.org/#terms-and-definitions)
-        first — the answer determines how your proposal is handled
+        first. The answer determines how the proposal is handled
         (see [GOVERNANCE.md](../blob/main/GOVERNANCE.md)).
+
+        Write the proposal in line with the
+        [editorial policy](../blob/main/EDITORIAL_POLICY.md) (`EDITORIAL_POLICY.md`).
 
         **Normative scope separation** (GOVERNANCE.md): entries keep three
         normative spaces apart — the ToIP reference vocabulary, Swiss law and

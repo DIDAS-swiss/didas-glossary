@@ -4,6 +4,17 @@ This glossary is a living document maintained by the DIDAS community. New terms,
 and improvements can be proposed by opening an issue or pull request in the
 [DIDAS Glossary repository](https://github.com/DIDAS-swiss/didas-glossary).
 
+### Editorial policy
+
+All content and contribution text in this repository, including term files,
+issues, pull requests, review comments, commit messages and generated
+artefacts, follows the
+[DIDAS editorial policy](https://github.com/DIDAS-swiss/didas-glossary/blob/main/EDITORIAL_POLICY.md)
+(`EDITORIAL_POLICY.md`). The conventions below apply in addition to it.
+[GOVERNANCE.md](https://github.com/DIDAS-swiss/didas-glossary/blob/main/GOVERNANCE.md),
+"Editorial policy", states how the two fit together and when a wording change
+counts as a change of meaning.
+
 ### Authoring conventions
 
 Terms are defined using the [spec-up-t](https://github.com/trustoverip/spec-up-t) toolchain.

@@ -16,6 +16,12 @@ recorded decision process.
 3. **Multilingual by default.** Every term carries aliases for all four working
    languages (EN/DE/FR/IT) unless the term is a proper name or a legal term of
    art with no established translation.
+4. **One editorial policy.** Term files, documentation, generated artefacts,
+   issues, pull requests, review comments and commit messages follow
+   [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md), the language and editorial
+   requirements shared by the DIDAS repositories. This document and the
+   contribution guide apply in addition to it (policy §1); see
+   [Editorial policy](#editorial-policy) for how the two fit together.
 
 ## The three-tier rule
 
@@ -66,6 +72,35 @@ Rules that follow:
    documentation inform the language-equivalents blocks and candidate lists;
    they define nothing and are cited as terminology, not as specification.
 
+## Editorial policy
+
+[EDITORIAL_POLICY.md](EDITORIAL_POLICY.md) is the common editorial policy of
+the DIDAS repositories (use-case-repository, industry-function-graph,
+didas-glossary). This repository applies it as follows; nothing here relaxes
+the policy.
+
+| Policy section | Implemented in this repository by |
+|---|---|
+| §5 Normative language | Uppercase MUST/SHOULD/MAY in a term file only in a paragraph that cites a Swiss source; `npm run check:toip` enforces this |
+| §7 Terminological consistency | This glossary is the reference the policy names. Term requests from the other DIDAS repositories enter through Workflow A like any other proposal |
+| §8 Separation of normative contexts | [Normative scope separation](#normative-scope-separation). Swiss legislation, the swiyu specifications and the Swiss Profiles form the second space; the ToIP Main Glossary is the international reference vocabulary; eIDAS 2 and the EU ARF are recorded as classified interoperability mapping only. International technical standards (for example IETF SD-JWT VC, OpenID4VP) support a swiyu statement only as profiled by a Swiss Profile (rule 1 above) |
+| §13 Mandatory editorial review | The pull request template and the review gate in Workflow A, step 4 |
+| §14 Existing repository content | The distinction below between editorial corrections and changes of meaning |
+
+**Editorial corrections and changes of meaning.** An editorial correction
+changes spelling, punctuation, formatting or sentence structure and leaves
+the definition, every normative statement, every mapping classification and
+every legal reading unchanged. Editorial corrections may be batched in one
+pull request and need code-owner approval only. A wording change that could
+alter any of those is a change of meaning: it goes through Workflow A as a
+*Change to existing term* issue, with the `legal-review` label where statutory
+wording is involved. Quotations from legislation, specifications and the ToIP
+Main Glossary are reproduced as published, including their spelling; they are
+not editorial corrections.
+
+The initial editorial assessment of the existing content is recorded in
+[editorial/2026-12-15-initial-assessment.md](editorial/2026-12-15-initial-assessment.md).
+
 ## Roles
 
 - **Community** — anyone may propose a new term or a change via the issue
@@ -87,7 +122,8 @@ Rules that follow:
    labels `needs-work` / `rejected` with reasons.
 3. **Drafting**: a term file is authored on a branch per the conventions in
    `spec/outro.md`; the PR carries `Closes #N`.
-4. **Review gates**: code-owner (editorial) approval is required; the
+4. **Review gates**: code-owner (editorial) approval is required and includes
+   the editorial review of [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md) §13; the
    `legal-review` label adds the legal reviewer as a second gate. Contested
    rulings escalate per the section below.
 5. **Publication**: merge to `main` re-renders and publishes the glossary.

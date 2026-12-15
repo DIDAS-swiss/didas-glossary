@@ -48,5 +48,7 @@ jobs:
             Review the diff of `output/xrefs-data.json` — approving and merging
             this PR constitutes editorial re-approval of the changed upstream
             definitions (see GOVERNANCE.md, Workflow B).
+
+            Wording changed in this PR follows [EDITORIAL_POLICY.md](https://github.com/DIDAS-swiss/didas-glossary/blob/main/EDITORIAL_POLICY.md).
           labels: glossary
           delete-branch: true

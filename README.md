@@ -29,6 +29,10 @@ the swiyu trust ecosystem, maintained by the DIDAS community.
   [federation/toip-review.md](federation/toip-review.md).
 - **EU/CH interoperability mapping**: terminology-level, classified per pair,
   in [spec/eu-mapping.md](spec/eu-mapping.md), rendered as a section of the published glossary.
+- **Editorial policy**: [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md), the
+  language and editorial requirements shared by the DIDAS repositories. It
+  applies to term files, documentation, generated artefacts, issues, pull
+  requests, review comments and commit messages.
 - **Authoring conventions**: documented in the contribution guide at the end
   of the rendered glossary (`spec/outro.md`).
 - **Changelog**: notable changes are recorded in [changelog/](changelog/).
