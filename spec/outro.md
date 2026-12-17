@@ -3,6 +3,9 @@
 This glossary is a living document maintained by the DIDAS community. New terms, corrections,
 and improvements can be proposed by opening an issue or pull request in the
 [DIDAS Glossary repository](https://github.com/DIDAS-swiss/didas-glossary).
+Term files, documentation, issues and pull requests follow the
+[editorial policy](https://github.com/DIDAS-swiss/didas-glossary/blob/main/EDITORIAL_POLICY.md)
+common to the DIDAS repositories, together with the conventions below.
 
 ### Authoring conventions
 

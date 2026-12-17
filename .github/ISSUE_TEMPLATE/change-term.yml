@@ -5,6 +5,12 @@ labels: ["glossary", "modification of term", "proposal"]
 assignees:
   - jonpetersathan
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Text in this repository follows the
+        [editorial policy](https://github.com/DIDAS-swiss/didas-glossary/blob/main/EDITORIAL_POLICY.md).
+        A correction of wording and a change of meaning are filed separately.
   - type: input
     id: term
     attributes:
