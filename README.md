@@ -35,6 +35,7 @@ the swiyu trust ecosystem, maintained by the DIDAS community.
   common to the DIDAS repositories, applies to term files, documentation,
   issues, pull requests and comments. `python3 scripts/editorial_check.py
   --changed origin/main` reports the patterns it lists in changed lines.
+  Tools and automated workflows follow [AGENTS.md](AGENTS.md).
 - **Changelog**: notable changes are recorded in [changelog/](changelog/).
 
 ## Common commands

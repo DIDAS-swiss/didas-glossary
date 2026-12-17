@@ -9,6 +9,8 @@
   patterns from the policy that can be found mechanically (listed expressions,
   contrasts, em dashes, sharp s, American spellings) in the lines a pull request
   adds or rewrites. The workflow reports warnings and does not fail.
+- `AGENTS.md`: instructions for tools and automated workflows that write to
+  the repository. They refer to the policy, the guidelines and the checks to run.
 
 ## Changed
 
