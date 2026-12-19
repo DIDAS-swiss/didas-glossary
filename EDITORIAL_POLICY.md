@@ -221,6 +221,8 @@ Do not imply that:
 * Protected Issuance establishes legal liability.
 * A technically valid credential necessarily satisfies a regulatory requirement.
 
+An attribute (claim) of a credential is one data element with a defined type, taken from a source that defines it: the issuer's schema, a catalogue such as I14Y, a standard, or the law that defines the document. A bundle of facts, an alternative or a narrative summary is not an attribute. Where no source defines the data elements, say so; do not invent attributes to fill the gap.
+
 Describe semantic mappings using explicit concept definitions, relationships, constraints and transformation requirements.
 
 In a mapping table, label the Swiss source as such and any foreign claim set as a comparison, never as the target (section 8).
