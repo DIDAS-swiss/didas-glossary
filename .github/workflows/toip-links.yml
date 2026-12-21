@@ -13,6 +13,7 @@ on:
     paths:
       - 'spec/terms-definitions/**'
       - 'output/xrefs-data.json'
+      - 'federation/swiyu-refs.md'
       - 'scripts/check-toip-links.mjs'
       - '.github/workflows/toip-links.yml'
   push:
