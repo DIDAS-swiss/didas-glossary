@@ -14,14 +14,14 @@
 
 ~ Supporting definitions:
 
-~ [CIRPASS, EU-funded project — descriptive, not a normative source]: "A structured collection of product-related data with pre-defined scope and agreed data management and access rights conveyed through a unique identifier, accessible via electronic means through a data carrier." ([CIRPASS — DPP in a nutshell](https://cirpassproject.eu/dpp-in-a-nutshell/))
+~ [CIRPASS, EU-funded project; descriptive, not a normative source]: "A structured collection of product-related data with pre-defined scope and agreed data management and access rights conveyed through a unique identifier, accessible via electronic means through a data carrier." ([CIRPASS — DPP in a nutshell](https://cirpassproject.eu/dpp-in-a-nutshell/))
 
 ~ Relation to ToIP: no equivalent term.
 
 ~ Language equivalents:
 
-~ [DE] **digitaler Produktpass** *(proposed — to be verified against the German language version of Regulation (EU) 2024/1781)*
+~ [DE] **digitaler Produktpass** *(proposed; to be verified against the German language version of Regulation (EU) 2024/1781)*
 
-~ [FR] **passeport numérique de produit** *(proposed — to be verified against the French language version)*
+~ [FR] **passeport numérique de produit** *(proposed; to be verified against the French language version)*
 
-~ [IT] **passaporto digitale del prodotto** *(proposed — to be verified against the Italian language version)*
+~ [IT] **passaporto digitale del prodotto** *(proposed; to be verified against the Italian language version)*

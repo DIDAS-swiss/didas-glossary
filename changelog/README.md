@@ -20,3 +20,4 @@ To document a change, add a new dated file here as part of the same pull request
 - [2026-12-19: Credential attributes are typed data elements](2026-12-19-claims-as-attributes.md)
 - [2026-12-21: Translation drift compares the content of tbx/](2026-12-21-translation-drift-tbx-tree.md)
 - [2026-12-21: Spec-term map complete; ToIP references embedded in the rendered page](2026-12-21-spec-term-map-and-xrefs.md)
+- [2026-12-21: Editorial corrections](2026-12-21-editorial-corrections.md)

@@ -4,7 +4,7 @@
 
 ~ Relation to ToIP: equivalent with Swiss extension — [[xref: toip-glossary, issuer]].
 
-~ swiyu protocol context: before issuing, an issuer registers a `did:webvh` identifier (version 1.0) in the Base Registry and publishes the verification material for the keys used to sign its credentials ([Swiss Profile Anchor](https://swiyu-admin-ch.github.io/specifications/swiss-profile-anchor/)). This publication provides the information a [[ref: verifier]] needs for cryptographic signature verification — no more: it identifies the signing key, not the organisation's legitimacy. Issuance itself follows **OpenID4VCI 1.0** as profiled by [Swiss Profile Issuance](https://swiyu-admin-ch.github.io/specifications/swiss-profile-issuance/).
+~ swiyu protocol context: before issuing, an issuer registers a `did:webvh` identifier (version 1.0) in the Base Registry and publishes the verification material for the keys used to sign its credentials ([Swiss Profile Anchor](https://swiyu-admin-ch.github.io/specifications/swiss-profile-anchor/)). This publication provides the information a [[ref: verifier]] needs for cryptographic signature verification and no more: it identifies the signing key, not the organisation's legitimacy. Issuance itself follows **OpenID4VCI 1.0** as profiled by [Swiss Profile Issuance](https://swiyu-admin-ch.github.io/specifications/swiss-profile-issuance/).
 
 ~ The following are separate properties and none follows from another: that a credential's signature verifies (cryptography); who the issuer is (identifier registration); whether the applicable [[ref: trust statement]]s about the issuer are valid; whether the [[ref: trust protocol]] evaluation derives viTM for the issuer in this interaction; whether that evaluation derives the governed use case authorization marker (gucaTM) for the issuer and credential type in this interaction; what the credential's current status is ([[ref: status list]]); and whether a relying party accepts credentials from this issuer (acceptance policy).
 
@@ -12,10 +12,10 @@
 
 ~ Language equivalents:
 
-~ [DE] **Aussteller**, **Ausstellerin** — offizielle swiyu-Übersetzung: **ausstellende Organisation** (official swiyu translation, [swiyu_glossary](https://github.com/swiyu-admin-ch/swiyu_glossary))
+~ [DE] **Aussteller**, **Ausstellerin**; offizielle swiyu-Übersetzung: **ausstellende Organisation** (official swiyu translation, [swiyu_glossary](https://github.com/swiyu-admin-ch/swiyu_glossary))
 
-~ [FR] **émetteur**, **émettrice** — terminologie swiyu actuelle: **organisation émettrice** (swiyu terminology table, 2026-11; the published termbase still carries *émetteur*)
+~ [FR] **émetteur**, **émettrice**; terminologie swiyu actuelle: **organisation émettrice** (swiyu terminology table, 2026-11; the published termbase still carries *émetteur*)
 
-~ [IT] **emittente** — terminologia swiyu attuale: **organizzazione emittente** (swiyu terminology table, 2026-11)
+~ [IT] **emittente**; terminologia swiyu attuale: **organizzazione emittente** (swiyu terminology table, 2026-11)
 
 ~ [RM] **emittent** (official swiyu translation)

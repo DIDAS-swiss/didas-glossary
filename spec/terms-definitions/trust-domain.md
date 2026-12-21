@@ -1,6 +1,6 @@
 [[def: trust domain, trust domains, trust space, trust spaces, Vertrauensraum, Vertrauensräume, espace de confiance, spazio di fiducia]]
 
-~ A governance-defined scope in which actors apply a common set of rules for evaluating identifiers, roles, [[ref: credential]] types, authorisations, trust information and acceptance policies. Multiple trust domains can coexist on the same [[ref: trust infrastructure]] — sectoral, federal or international — each with its own [[ref: governance]], its own acceptance rules and, where applicable, its own trust statements.
+~ A governance-defined scope in which actors apply a common set of rules for evaluating identifiers, roles, [[ref: credential]] types, authorisations, trust information and acceptance policies. Multiple trust domains can coexist on the same [[ref: trust infrastructure]] (sectoral, federal or international), each with its own [[ref: governance]], its own acceptance rules and, where applicable, its own trust statements.
 
 ~ A trust domain is to be distinguished from the [[ref: trust infrastructure]] (the federal technical and organisational basis) and from the [[ref: ecosystem]] (the totality of actors building on it). A trust domain becomes concretely visible where a [[ref: governing authority]] publishes via the trust infrastructure which actors may issue which credential types.
 

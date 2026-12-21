@@ -12,7 +12,7 @@
 
 ~ Language equivalents:
 
-~ [DE] **Vertrauensaussage** — in der Praxis wird meist **Trust Statement** verwendet
+~ [DE] **Vertrauensaussage**; in der Praxis wird meist **Trust Statement** verwendet
 
 ~ [FR] **déclaration de confiance**
 
