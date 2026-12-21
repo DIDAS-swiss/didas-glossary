@@ -21,3 +21,4 @@ To document a change, add a new dated file here as part of the same pull request
 - [2026-12-21: Translation drift compares the content of tbx/](2026-12-21-translation-drift-tbx-tree.md)
 - [2026-12-21: Spec-term map complete; ToIP references embedded in the rendered page](2026-12-21-spec-term-map-and-xrefs.md)
 - [2026-12-21: Editorial corrections](2026-12-21-editorial-corrections.md)
+- [2026-12-22: Scheduled refresh of the ToIP definitions works again](2026-12-22-xrefs-refresh.md)
