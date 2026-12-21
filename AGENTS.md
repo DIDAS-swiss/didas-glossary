@@ -25,11 +25,15 @@ contribution guide in [spec/outro.md](spec/outro.md).
 4. Keep the three normative spaces apart as GOVERNANCE.md, *Normative scope
    separation*, requires. Only Swiss law and the Swiss Profiles carry swiyu
    statements; EU material enters as a classified mapping.
-5. Keep term ids, `[[…]]` references, ToIP ids and names as they are.
-6. `docs/index.html` is rendered from `spec/` on merge; do not edit it by hand.
+5. In a mapping, the Swiss source (Swiss law, a Swiss Profile, or an official
+   swiyu specification) is authoritative. Name a European or other foreign claim
+   set as a comparison, never as the target or the authority a Swiss term maps
+   towards (policy, sections 8 and 10).
+6. Keep term ids, `[[…]]` references, ToIP ids and names as they are.
+7. `docs/index.html` is rendered from `spec/` on merge; do not edit it by hand.
    `docs/custom-assets/` is edited by hand.
-7. Do not present a proposal as a DIDAS position (policy, section 12).
-8. Do not merge or approve pull requests. The code owners decide
+8. Do not present a proposal as a DIDAS position (policy, section 12).
+9. Do not merge or approve pull requests. The code owners decide
    (GOVERNANCE.md, Workflow A).
 
 ## Checks before a pull request

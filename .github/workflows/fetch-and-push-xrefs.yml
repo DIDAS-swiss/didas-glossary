@@ -19,18 +19,16 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Test the refresh script
+        run: python3 -m unittest tests.test_refresh_toip_xrefs
+
+      # spec-up-t no longer ships get-xrefs-data.js, which this step called until
+      # it failed in September 2026. The script keeps the same cache format:
+      # upstream Markdown and the commit that last changed each term.
       - name: Fetch xrefs 🔧
         env:
           GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          echo "start install"
-          npm install
-          echo "end install"
-          echo "Spec-Up-T version:"
-          npm list spec-up-t
-          echo "start fetching xrefs"
-          node -e "require('spec-up-t/src/get-xrefs-data.js').getXrefsData(process.env.GITHUB_API_TOKEN)"
-          rm -rf node_modules
+        run: python3 scripts/refresh_toip_xrefs.py
 
       # Upstream (ToIP) definition changes must be re-approved by the
       # editorial team, so changes arrive as a PR, not a direct push to main.

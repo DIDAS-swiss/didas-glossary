@@ -191,6 +191,8 @@ Use the European Interoperability Framework as a methodological reference.
 
 Do not import normative authority through terminological similarity or cross-references.
 
+A credential or semantic mapping, and any comparison table, names a comparison, not a target. The Swiss source — Swiss legislation, an official swiyu specification, a Swiss Profile, or the Swiss data structure cited — remains authoritative. A European or other foreign claim set in such a mapping is a comparative reference only; do not label it, or treat it, as the target, the authority or the specification that the Swiss credential maps towards or derives from.
+
 ## 9. Use case language
 
 Describe a use case through its actual business or administrative context.
@@ -219,7 +221,11 @@ Do not imply that:
 * Protected Issuance establishes legal liability.
 * A technically valid credential necessarily satisfies a regulatory requirement.
 
+An attribute (claim) of a credential is one data element with a defined type, taken from a source that defines it: the issuer's schema, a catalogue such as I14Y, a standard, or the law that defines the document. A bundle of facts, an alternative or a narrative summary is not an attribute. Where no source defines the data elements, say so; do not invent attributes to fill the gap.
+
 Describe semantic mappings using explicit concept definitions, relationships, constraints and transformation requirements.
+
+In a mapping table, label the Swiss source as such and any foreign claim set as a comparison, never as the target (section 8).
 
 ## 11. Examples of acceptable wording
 

@@ -115,8 +115,8 @@ jobs:
 
             | | |
             |---|---|
-            | Previous baseline | `${{ steps.check.outputs.stored }}` |
-            | Current commit    | `${{ steps.check.outputs.latest }}` |
+            | Previous baseline | `${{ steps.check.outputs.stored }}` (`tbx/` tree `${{ steps.check.outputs.stored_tree }}`) |
+            | Current commit    | `${{ steps.check.outputs.latest }}` (`tbx/` tree `${{ steps.check.outputs.latest_tree }}`) |
             | Changed files     | `${{ steps.check.outputs.files }}` |
 
             [View diff on GitHub](https://github.com/swiyu-admin-ch/swiyu-admin-ch.github.io/compare/${{ steps.check.outputs.stored }}...${{ steps.check.outputs.latest }})
@@ -146,25 +146,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v3
 
+      - name: Test the drift check
+        run: python3 -m unittest discover -s tests
+
       - name: Check for termbase changes
         id: check
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          REPO="swiyu-admin-ch/swiyu_glossary"
-          LATEST=$(curl -sf \
-            -H "Authorization: token $GH_TOKEN" \
-            -H "Accept: application/vnd.github.v3+json" \
-            "https://api.github.com/repos/${REPO}/commits?path=tbx&per_page=1" \
-            | jq -r '.[0].sha')
-          STORED=$(cat output/swiyu-specs-cache/glossary-last-seen-commit.txt 2>/dev/null || echo "none")
-          echo "stored=$STORED" >> $GITHUB_OUTPUT
-          echo "latest=$LATEST" >> $GITHUB_OUTPUT
-          if [ "$LATEST" = "$STORED" ]; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-          else
-            echo "changed=true" >> $GITHUB_OUTPUT
-          fi
+        # Compares the tree of tbx/ at the stored and the latest commit, not the
+        # commit IDs: a new commit with unchanged tbx/ content raises no alert.
+        run: python3 scripts/tbx_drift.py output/swiyu-specs-cache/glossary-last-seen-commit.txt
 
       - name: Update translation baseline
         if: steps.check.outputs.changed == 'true'
@@ -185,8 +176,8 @@ jobs:
 
             | | |
             |---|---|
-            | Previous baseline | `${{ steps.check.outputs.stored }}` |
-            | Current commit    | `${{ steps.check.outputs.latest }}` |
+            | Previous baseline | `${{ steps.check.outputs.stored }}` (`tbx/` tree `${{ steps.check.outputs.stored_tree }}`) |
+            | Current commit    | `${{ steps.check.outputs.latest }}` (`tbx/` tree `${{ steps.check.outputs.latest_tree }}`) |
 
             [View diff on GitHub](https://github.com/swiyu-admin-ch/swiyu_glossary/compare/${{ steps.check.outputs.stored }}...${{ steps.check.outputs.latest }})
 
@@ -246,8 +237,8 @@ jobs:
 
             | | |
             |---|---|
-            | Previous baseline | `${{ steps.check.outputs.stored }}` |
-            | Current commit    | `${{ steps.check.outputs.latest }}` |
+            | Previous baseline | `${{ steps.check.outputs.stored }}` (`tbx/` tree `${{ steps.check.outputs.stored_tree }}`) |
+            | Current commit    | `${{ steps.check.outputs.latest }}` (`tbx/` tree `${{ steps.check.outputs.latest_tree }}`) |
 
             [View diff on GitHub](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/compare/${{ steps.check.outputs.stored }}...${{ steps.check.outputs.latest }})
 
