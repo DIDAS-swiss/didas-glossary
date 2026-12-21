@@ -18,3 +18,4 @@ To document a change, add a new dated file here as part of the same pull request
 - [2026-12-15: Editorial policy](2026-12-15-editorial-policy.md)
 - [2026-12-17: Mappings name a comparison, not a target](2026-12-17-mapping-comparison-framing.md)
 - [2026-12-19: Credential attributes are typed data elements](2026-12-19-claims-as-attributes.md)
+- [2026-12-21: Translation drift compares the content of tbx/](2026-12-21-translation-drift-tbx-tree.md)
