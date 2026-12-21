@@ -165,8 +165,9 @@ After adding any `[[xref:]]` or `[[tref:]]` reference, run:
 npm run xrefs
 ```
 
-This fetches the current definition from the Trust over IP Main Glossary via the
-GitHub API and caches it in `output/xrefs-data.json`. Commit the updated cache file
+This runs `scripts/refresh_toip_xrefs.py`, which fetches the current definition
+from the Trust over IP Main Glossary via the GitHub API and caches it, with the
+upstream commit, in `output/xrefs-data.json`. Commit the updated cache file
 so the rendered output is reproducible without network access.
 
 A GitHub Actions workflow (`fetch-and-push-xrefs.yml`) runs this automatically on schedule.
