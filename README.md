@@ -44,7 +44,7 @@ the swiyu trust ecosystem, maintained by the DIDAS community.
 npm install        # install toolchain
 npm run edit       # local editing mode
 npm run render     # render the glossary to docs/
-npm run xrefs      # refresh cached ToIP definitions (needs GITHUB_API_TOKEN in .env)
+npm run xrefs      # refresh cached ToIP definitions (GITHUB_API_TOKEN optional)
 npm run freeze     # snapshot a numbered version under docs/versions/
 ```
 
