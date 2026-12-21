@@ -2,9 +2,9 @@
 
 ## Purpose
 
-This glossary establishes a common language for all actors participating in the swiyu trust ecosystem, Switzerland's open, interoperable infrastructure for digital credentials based on the Federal Act on Electronic Proof of Identity (BGEID). It is intended for public-sector bodies, private organisations, technology providers, and civil society alike.
+This glossary defines terms used by issuers, holders, verifiers and governance actors in the swiyu trust ecosystem, which builds on the trust infrastructure established under the Federal Act on Electronic Proof of Identity and Other Electronic Credentials (BGEID). It is intended for public-sector bodies, private organisations, technology providers and civil society.
 
-Clear, shared terminology is a prerequisite for interoperability. When issuers, holders, verifiers, and governance actors use the same concepts in the same way, trust can be established and verified reliably across cantonal boundaries, sector lines and organisational contexts.
+Each entry states its relationship to the Trust over IP Main Glossary, its legal or specification source and, where established, its German, French and Italian equivalents.
 
 ## Scope
 
@@ -13,7 +13,7 @@ The glossary covers concepts in the following areas:
 - **Digital identity and credentials**: the core data structures and roles of the swiyu ecosystem ([[ref: credential]]s, verifiable credentials, holders, issuers, verifiers)
 - **Decentralised identity infrastructure**: identifiers, registries, wallets, and cryptographic foundations
 - **Governance**: trust frameworks, governance documents, and the regulatory context of the BGEID
-- **Alignment with international standards**: terms are aligned with the [Trust over IP (ToIP) Main Glossary](https://glossary.trustoverip.org/) and eSSIF-Lab where applicable. Note that the swiyu credential format is IETF SD-JWT VC as profiled by the [Swiss Profile](https://swiyu-admin-ch.github.io/specifications/swiss-profile-vc/); the W3C Verifiable Credentials Data Model is referenced for terminology only and is not a supported format in the Swiss Profile
+- **Alignment with international standards**: each term states its relationship to the [Trust over IP (ToIP) Main Glossary](https://glossary.trustoverip.org/). Other vocabularies, such as eSSIF-Lab, are cited in the entries that use them. Note that the swiyu credential format is IETF SD-JWT VC as profiled by the [Swiss Profile](https://swiyu-admin-ch.github.io/specifications/swiss-profile-vc/); the W3C Verifiable Credentials Data Model is referenced for terminology only and is not a supported format in the Swiss Profile
 - **Applications**: use cases discussed in and around the swiyu ecosystem, such as [[ref: E-Collecting]] and the [[ref: digital product passport]] (each entry states its own legal basis and what it does and does not assert about the trust infrastructure)
 
 Where a term is fully covered by the ToIP glossary, the DIDAS glossary cross-references it rather than duplicating the definition.
