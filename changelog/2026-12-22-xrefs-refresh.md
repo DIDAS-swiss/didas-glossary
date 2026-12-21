@@ -15,3 +15,6 @@
 - `npm run xrefs` runs the script. `remove-xref.js` relied on the same missing
   module and is removed; `npm run removexref` now explains that deleting the
   xref from the term file and refreshing drops the entry.
+- `.gitignore` excludes Python bytecode (`__pycache__/`, `*.pyc`); two tracked
+  bytecode files are removed. Without this the automated pull request carried
+  the bytecode the unit tests left behind.
