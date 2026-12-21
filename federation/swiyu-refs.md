@@ -15,13 +15,16 @@ paragraph of a term. Keep `Spec file` matching the filename under `_specificatio
 | `verifiable-credential` | `swiss-profile-vc.md` | Referenced specs table; §4; SD-JWT VC section | SD-JWT = RFC 9901, SD-JWT VC = draft-15, TSL = draft-20; `profile_version` = swiss-profile-vc:1.0.0; `cnf`/SD-JWT+KB key binding | 2026-09-13 |
 | `verifiable-credential` | `swiss-profile-issuance.md` | §3.3.1 | Only IETF SD-JWT VC is supported; W3C VCDM and ISO mdoc are NOT SUPPORTED | 2026-09-13 |
 | `credential` | `swiss-profile-vc.md` | §4; SD-JWT VC section | swiyu credential structure (SD-JWT VC, `vct`, registered claims, status reference) | 2026-09-13 |
+| `credential` | `swiss-profile-issuance.md` | §3.3.1 | credential format profiles W3C VCDM and ISO mdoc are NOT SUPPORTED | 2026-12-21 |
 | `claim` | `swiss-profile-vc.md` | §4.1; SD-JWT VC section (registered claims) | payload MUST NOT contain permanently disclosed claims; `iat`/`exp`/`vct_metadata_uri` MUST NOT be disclosures; `sub` and `expiry_date` MUST be disclosures | 2026-09-13 |
 | `claim` | `swiss-profile-trust.md` | Protected fields | protected field `personal_administrative_number` (AHV number) requires verifier authorisation | 2026-09-13 |
 | `selective-disclosure` | `swiss-profile-vc.md` | §4.1–4.2 | SD-JWT (RFC 9901) disclosure mechanics; decoy digests NOT SUPPORTED; recursive disclosures MUST be supported | 2026-09-13 |
 | `status-list` | `swiss-profile-vc.md` | Token Status List (TSL) Draft 20 sections | status list token signing rules; status provider MUST be the FOITT registry ("to prevent observability of Issuers"); size and freshness rules | 2026-09-13 |
 | `issuer` | `swiss-profile-issuance.md` | §3.3.1; §3.3.3; DPoP sections | OpenID4VCI 1.0; Pre-Authorized Code Flow MUST be supported; key attestation for hardware-bound keys | 2026-09-13 |
 | `issuer` | `swiss-profile-anchor.md` | did:webvh sections | did:webvh 1.0 registration in the Base Registry; published key material; DID document constraints | 2026-09-13 |
+| `issuer` | `swiss-profile-trust.md` | Trust requirements | normative force of the trust markers derived from the governing actor's authorisation statement for issuer and credential type | 2026-12-21 |
 | `verifier` | `swiss-profile-verification.md` | JAR and OpenID4VP sections | verification requests as JAR; OpenID4VP 1.0; DCQL query; `response_mode` MUST be direct_post.jwt | 2026-09-13 |
+| `verifier` | `swiss-profile-trust.md` | Trust requirements | wallet evaluates statements about the verifier before disclosure; normative force of specific markers | 2026-12-21 |
 | `wallet` | `swiss-profile-issuance.md` | DPoP sections | what reaches the wallet at issuance; DPoP nonce handling; key attestation duty | 2026-09-13 |
 | `wallet` | `swiss-profile-vc.md` | Validation of aud claim in Key Binding JWT | wallet MUST verify the verifier's `client_id` before including it in the KB JWT `aud` | 2026-09-13 |
 | `wallet` | `swiss-profile-verification.md` | OpenID4VP sections | what leaves the wallet at presentation | 2026-09-13 |
@@ -70,3 +73,7 @@ All ten spec files in `_specifications/` are watched by the drift workflow:
 | `swiss-profile-portability.md` | https://swiyu-admin-ch.github.io/specifications/swiss-profile-portability/ |
 | `swiss-profile-proximity.md` | https://swiyu-admin-ch.github.io/specifications/swiss-profile-proximity/ |
 | `oca-v1-0.md` | https://swiyu-admin-ch.github.io/specifications/oca-v1-0/ |
+| `trust-marker` | `trust-protocol-v2-0.md` | Trust Markers | the five markers viTM, caTM, tvTM, gucTM, gucaTM and what each establishes | 2026-12-21 |
+| `trust-marker` | `swiss-profile-trust.md` | Trust requirements | actor MUST validate the trust relationship; MUST decline gucTM without gucaTM; SHOULD decline without viTM; wallet MAY decline without caTM or tvTM (version 1.0, draft) | 2026-12-21 |
+| `trust-statement` | `trust-protocol-v2-0.md` | Introduction; Statement types | JWTs signed by a root trust anchor; trust / trust list / public statements; idTS, vqPS, pvaTS, piaTS, piTLS, ncTLS; a statement that fails validation MUST NOT set a marker | 2026-12-21 |
+| `trust-statement` | `swiss-profile-trust.md` | Environment specific details | swiyu Trust Registry publishes and serves the statements; root trust anchors | 2026-12-21 |

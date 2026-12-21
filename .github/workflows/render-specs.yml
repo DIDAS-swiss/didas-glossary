@@ -31,6 +31,8 @@ jobs:
           echo "OUTPUT_PATH=$OUTPUT_PATH" >> $GITHUB_ENV
 
       - name: Install and Build 🔧 # This example project is built using npm and outputs the result to the 'build' folder. Replace with the commands required to build your project, or remove this step entirely if your site is pre-built.
+        env:
+          GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           echo "start install"
           npm install
@@ -38,7 +40,12 @@ jobs:
           echo "Spec-Up-T version:"
           npm list spec-up-t
           echo "start render"
-          node -e "require('spec-up-t')({ nowatch: true })"
+          # collectExternalReferences scans the terms for [[xref: ...]], fetches the
+          # referenced ToIP definitions, embeds them (allXTrefs) and then renders.
+          # Rendering alone leaves allXTrefs empty, so no xref resolves locally.
+          node -e "require('spec-up-t/src/pipeline/references/collect-external-references.js').collectExternalReferences({ nowatch: true })"
+          echo "embedded xrefs:"
+          grep -c '"externalSpec": "toip-glossary"' .cache/xtrefs-data.json
           echo "end render"
           # Cache-bust the custom assets in the rendered page. Asset URLs are
           # otherwise identical across deploys, so browsers keep stale copies.

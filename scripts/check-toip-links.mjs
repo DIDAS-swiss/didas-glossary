@@ -43,6 +43,9 @@
  *      cites a Swiss source in the same paragraph — a swiyu-admin-ch.github.io
  *      link, a BGEID article or a Fedlex reference — because only Swiss law
  *      and the Swiss Profiles can carry swiyu statements
+ *   8. every swiyu specification a term cites has a row in
+ *      federation/swiyu-refs.md, which the spec drift workflow reads to name
+ *      the terms affected by a changed file
  *
  * Exit code 0 means all of these hold. Exit code 1 lists what does not.
  */
@@ -189,6 +192,30 @@ for (const { name, text } of files) {
           `Only Swiss law and the Swiss Profiles carry swiyu statements — cite the ` +
           `swiyu-admin-ch.github.io section or the BGEID article in the same paragraph`
       );
+    }
+  }
+}
+
+// 8. Every swiyu specification a term cites has a row in federation/swiyu-refs.md,
+//    so that the spec drift workflow can name the term when that file changes.
+const REFS = join(ROOT, 'federation', 'swiyu-refs.md');
+if (existsSync(REFS)) {
+  const mapped = new Set(
+    [...readFileSync(REFS, 'utf8').matchAll(/^\| `([a-z0-9-]+)` \| `([a-z0-9.-]+)\.md`/gm)]
+      .map(([, term, spec]) => `${term} ${spec}`)
+  );
+  for (const { name, text } of files) {
+    const term = name.replace(/\.md$/, '');
+    const cited = new Set(
+      [...text.matchAll(/swiyu-admin-ch\.github\.io\/specifications\/([a-z0-9.-]+)\//g)].map(([, s]) => s)
+    );
+    for (const spec of [...cited].sort()) {
+      if (!mapped.has(`${term} ${spec}`)) {
+        problems.push(
+          `${name}: cites the swiyu specification ${spec} but federation/swiyu-refs.md has no ` +
+            `row for \`${term}\` and \`${spec}.md\`, so the drift workflow cannot name this term`
+        );
+      }
     }
   }
 }
