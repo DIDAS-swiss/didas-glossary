@@ -10,3 +10,5 @@ build
 .history
 .env.example
 .cache
+__pycache__/
+*.pyc

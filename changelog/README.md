@@ -23,3 +23,4 @@ To document a change, add a new dated file here as part of the same pull request
 - [2026-12-21: Editorial corrections](2026-12-21-editorial-corrections.md)
 - [2026-12-21: swiyu Orchestrator role with source](2026-12-21-orchestrator-role.md)
 - [2026-12-21: Introduction, purpose and scope](2026-12-21-intro-purpose-scope.md)
+- [2026-12-22: Scheduled refresh of the ToIP definitions works again](2026-12-22-xrefs-refresh.md)
