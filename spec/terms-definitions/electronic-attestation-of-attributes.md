@@ -14,8 +14,8 @@
 
 ~ Language equivalents:
 
-~ [DE] **elektronische Attributsbescheinigung** *(proposed — verify against the German language version of Regulation (EU) 2024/1183)*
+~ [DE] **elektronische Attributsbescheinigung** *(proposed; verify against the German language version of Regulation (EU) 2024/1183)*
 
-~ [FR] **attestation électronique d'attributs** *(proposed — verify against the French language version)*
+~ [FR] **attestation électronique d'attributs** *(proposed; verify against the French language version)*
 
-~ [IT] **attestato elettronico di attributi** *(proposed — verify against the Italian language version)*
+~ [IT] **attestato elettronico di attributi** *(proposed; verify against the Italian language version)*

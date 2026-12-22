@@ -85,7 +85,7 @@ jobs:
             fi
           done
 
-          [ -z "$REPORT" ] && REPORT="No changed spec files matched — check all swiyu-context paragraphs manually."
+          [ -z "$REPORT" ] && REPORT="No changed spec files matched; check all swiyu-context paragraphs manually."
 
           {
             echo "report<<EOF"
@@ -107,7 +107,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "chore(federation): update swiyu spec drift baseline"
           branch: automation/swiyu-spec-drift
-          title: "swiyu spec drift detected — review affected glossary terms"
+          title: "swiyu spec drift detected: review affected glossary terms"
           body: |
             ## swiyu spec drift detected
 
@@ -168,7 +168,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "chore(federation): update swiyu translation drift baseline"
           branch: automation/swiyu-translation-drift
-          title: "swiyu official translations changed — review language equivalents"
+          title: "swiyu official translations changed: review language equivalents"
           body: |
             The official swiyu translation termbase
             ([swiyu-admin-ch/swiyu_glossary](https://github.com/swiyu-admin-ch/swiyu_glossary), `tbx/`)
@@ -229,7 +229,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "chore(federation): update ARF drift baseline"
           branch: automation/arf-drift
-          title: "EU ARF Annex 1 changed — review the EU/CH interoperability mapping"
+          title: "EU ARF Annex 1 changed: review the EU/CH interoperability mapping"
           body: |
             The definitions annex of the EU Architecture and Reference Framework
             ([eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework),

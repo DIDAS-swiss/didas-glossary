@@ -43,7 +43,7 @@ jobs:
           body: |
             Scheduled refresh of cached ToIP Main Glossary definitions.
 
-            Review the diff of `output/xrefs-data.json` — approving and merging
+            Review the diff of `output/xrefs-data.json`. Approving and merging
             this PR constitutes editorial re-approval of the changed upstream
             definitions (see GOVERNANCE.md, Workflow B).
           labels: glossary

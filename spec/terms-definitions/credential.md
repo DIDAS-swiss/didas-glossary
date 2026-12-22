@@ -20,10 +20,10 @@
 
 ~ Two official registers exist and differ in FR/IT: the BGEID legal wording and the swiyu product terminology (official swiyu translation, [swiyu_glossary](https://github.com/swiyu-admin-ch/swiyu_glossary)). Where they differ, both are given.
 
-~ [DE] **Nachweis** (also the official swiyu translation), **Beglaubigung** — im BGEID-Kontext auch: **elektronischer Nachweis**
+~ [DE] **Nachweis** (also the official swiyu translation), **Beglaubigung**; im BGEID-Kontext auch: **elektronischer Nachweis**
 
-~ [FR] **attestation** — dans le contexte de la LSIE: **attestation électronique**; terminologie produit swiyu: **document**
+~ [FR] **attestation**; dans le contexte de la LSIE: **attestation électronique**; terminologie produit swiyu: **document**
 
-~ [IT] **attestato** — nel contesto della LSIE: **attestato elettronico**; terminologia di prodotto swiyu: **documento**
+~ [IT] **attestato**; nel contesto della LSIE: **attestato elettronico**; terminologia di prodotto swiyu: **documento**
 
 ~ [RM] **cumprova** (official swiyu translation)

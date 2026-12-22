@@ -6,7 +6,7 @@
 
 ~ Relation to ToIP: equivalent with Swiss extension — [[xref: toip-glossary, governance]].
 
-~ [DIDAS — ecosystem governance]: the operational rules of a digital trust [[ref: ecosystem]]: who holds which decision rights and responsibilities; who is accountable to whom; who may participate in which role and under which requirements; how authorisations are granted, published and withdrawn; how policies evolve; and how non-compliance is detected and handled. In the swiyu ecosystem, parts of these rules become technically checkable through the [[ref: trust protocol]]; a [[ref: governing authority]] exercises them for a [[ref: trust domain]].
+~ [DIDAS, ecosystem governance]: the operational rules of a digital trust [[ref: ecosystem]]: who holds which decision rights and responsibilities; who is accountable to whom; who may participate in which role and under which requirements; how authorisations are granted, published and withdrawn; how policies evolve; and how non-compliance is detected and handled. In the swiyu ecosystem, parts of these rules become technically checkable through the [[ref: trust protocol]]; a [[ref: governing authority]] exercises them for a [[ref: trust domain]].
 
 ~ Supporting definitions:
 

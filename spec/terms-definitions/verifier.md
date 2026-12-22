@@ -6,7 +6,7 @@
 
 ~ Relation to ToIP: equivalent with Swiss extension — [[xref: toip-glossary, verifier]].
 
-~ swiyu protocol context ([Swiss Profile Verification](https://swiyu-admin-ch.github.io/specifications/swiss-profile-verification/), version 1.0): a verifier sends verification requests as JWT-Secured Authorization Requests (JAR) under **OpenID4VP 1.0**, names the claims it seeks in a DCQL query, and receives the response in `direct_post.jwt` mode. The presentation request identifies the claims sought by the verifier; separate governance rules and wallet policy may restrict which claims the verifier is authorised to request or process — see the protected fields in [[ref: claim]] and the trust markers in [[ref: trust protocol]].
+~ swiyu protocol context ([Swiss Profile Verification](https://swiyu-admin-ch.github.io/specifications/swiss-profile-verification/), version 1.0): a verifier sends verification requests as JWT-Secured Authorization Requests (JAR) under **OpenID4VP 1.0**, names the claims it seeks in a DCQL query, and receives the response in `direct_post.jwt` mode. The presentation request identifies the claims sought by the verifier; separate governance rules and wallet policy may restrict which claims the verifier is authorised to request or process; see the protected fields in [[ref: claim]] and the trust markers in [[ref: trust protocol]].
 
 ~ swiyu governance context: trust and governance information about a verifier can be evaluated by the wallet before disclosure. Under the [[ref: trust protocol]] the wallet retrieves the applicable [[ref: trust statement]]s about the verifier, validates them, derives the [[ref: trust marker]]s for that interaction, and can display them; it then applies its own policy, and the [Swiss Profile Trust](https://swiyu-admin-ch.github.io/specifications/swiss-profile-trust/) attaches normative force to specific markers. The resulting trust marker is an evaluation result for that interaction, not a persistent property of the verifier.
 
@@ -14,10 +14,10 @@
 
 ~ Language equivalents:
 
-~ [DE] **Verifikator**, **Verifikatorin** — offizielle swiyu-Übersetzung: **prüfende Organisation** (official swiyu translation, [swiyu_glossary](https://github.com/swiyu-admin-ch/swiyu_glossary))
+~ [DE] **Verifikator**, **Verifikatorin**; offizielle swiyu-Übersetzung: **prüfende Organisation** (official swiyu translation, [swiyu_glossary](https://github.com/swiyu-admin-ch/swiyu_glossary))
 
-~ [FR] **vérificateur**, **vérificatrice** — terminologie swiyu actuelle: **organisation vérificatrice** (swiyu terminology table, 2026-11; the published termbase still carries *vérificateur*)
+~ [FR] **vérificateur**, **vérificatrice**; terminologie swiyu actuelle: **organisation vérificatrice** (swiyu terminology table, 2026-11; the published termbase still carries *vérificateur*)
 
-~ [IT] **verificatore**, **verificatrice** — terminologia swiyu attuale: **organizzazione verificatrice** (swiyu terminology table, 2026-11)
+~ [IT] **verificatore**, **verificatrice**; terminologia swiyu attuale: **organizzazione verificatrice** (swiyu terminology table, 2026-11)
 
 ~ [RM] **verifitgader** (official swiyu translation)
