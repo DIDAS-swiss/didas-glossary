@@ -1,6 +1,6 @@
 [[def: EBPI, Epidemiology Biostatistics and Prevention Institute, Institut für Epidemiologie Biostatistik und Prävention]]
 
-~ The Epidemiology, Biostatistics and Prevention Institute (EBPI) of the University of Zurich — in German: Institut für Epidemiologie, Biostatistik und Prävention. A university institute working in four interconnected areas: research, research methods, services, and teaching & training, with the stated mission of improving people's health by better understanding what keeps people healthy and what makes them ill.
+~ The Epidemiology, Biostatistics and Prevention Institute (EBPI) of the University of Zurich (in German: Institut für Epidemiologie, Biostatistik und Prävention). A university institute working in four interconnected areas: research, research methods, services, and teaching & training, with the stated mission of improving people's health by better understanding what keeps people healthy and what makes them ill.
 
 ~ The cantonal programme *Prävention und Gesundheitsförderung Kanton Zürich* operates on behalf of the Zurich Health Directorate and is structurally affiliated with the EBPI.
 

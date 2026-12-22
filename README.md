@@ -1,6 +1,6 @@
 # didas-glossary
 
-Repository for glossary.didas.swiss — the DIDAS Glossary, a common language for
+Repository for glossary.didas.swiss, the DIDAS Glossary, a common language for
 the swiyu trust ecosystem, maintained by the DIDAS community.
 
 **📖 Published glossary: https://didas-swiss.github.io/didas-glossary/**
@@ -13,7 +13,7 @@ the swiyu trust ecosystem, maintained by the DIDAS community.
   [Trust over IP Main Glossary](https://glossary.trustoverip.org/): common
   SSI/VC terms are adopted or cross-referenced rather than redefined.
 - Every term carries aliases in all four working languages (EN/DE/FR/IT).
-- **Normative scope separation**: entries keep three normative spaces apart —
+- **Normative scope separation**: entries keep three normative spaces apart:
   the ToIP reference vocabulary, Swiss law and the Swiss Profiles (the only
   sources for swiyu statements), and eIDAS 2 / EU ARF (interoperability
   mapping only). No entry imports authority from one space into another; see
@@ -23,7 +23,7 @@ the swiyu trust ecosystem, maintained by the DIDAS community.
 
 - **Propose a term or a change**: use the issue forms (New term / Change to
   existing term). The forms ask for a ToIP check and language aliases.
-- **Decision process**: see [GOVERNANCE.md](GOVERNANCE.md) — the three-tier
+- **Decision process**: see [GOVERNANCE.md](GOVERNANCE.md) for the three-tier
   rule (adopt / extend / own), review gates, and publication flow.
 - **ToIP federation review**: tracked term-by-term in
   [federation/toip-review.md](federation/toip-review.md).
@@ -54,7 +54,7 @@ npm run freeze     # snapshot a numbered version under docs/versions/
 
 | Package | Pinned to | Reason |
 |---------|-----------|--------|
-| axios   | ^1.17.0   | CVE-2026-44495 — prototype pollution in config merge |
+| axios   | ^1.17.0   | CVE-2026-44495: prototype pollution in config merge |
 
 ## Licensing
 
@@ -62,7 +62,7 @@ npm run freeze     # snapshot a numbered version under docs/versions/
 |---|---|
 | Glossary content (`spec/`, `federation/`, rendered `docs/`) | [CC BY 4.0](LICENSE-CONTENT) |
 | Software components (workflows, scripts, toolchain config) | [MIT](LICENSE) |
-| Third-party quoted/transcluded material | Original terms — see [NOTICE.md](NOTICE.md) |
+| Third-party quoted/transcluded material | Original terms; see [NOTICE.md](NOTICE.md) |
 
 The [ToIP Main Glossary](https://glossary.trustoverip.org/), which this
 glossary federates with, is licensed under

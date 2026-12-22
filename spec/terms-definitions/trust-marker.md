@@ -10,7 +10,7 @@
 
 ~ swiyu context ([Trust Protocol 2.0](https://swiyu-admin-ch.github.io/specifications/trust-protocol-v2-0/), draft): the protocol describes five markers. **viTM**, Verified Identity, where the identity of the actor is validated by the governing actor. **caTM**, Compliant Actor, where the actor was not identified as a non-compliant actor in the ecosystem. **tvTM**, Transparent Verification, where the *type* of verification is published for third-party review, not the individual verification. **gucTM**, Governed use case, where the issuance or verification is identified as protected by a governing actor, so an authorisation is needed to proceed. **gucaTM**, Governed use case authorization, where the applicable authorisation for that use case has been established for the actor in this evaluation.
 
-~ swiyu context — normative force ([Swiss Profile Trust](https://swiyu-admin-ch.github.io/specifications/swiss-profile-trust/), version 1.0, draft): an ecosystem actor **MUST** validate the trust relationship; an actor **MUST** decline a trust relationship for which the evaluation derives gucTM without gucaTM; an actor **SHOULD** decline one without viTM; and the **wallet MAY** decline, during verification, one without caTM or without tvTM.
+~ swiyu context, normative force ([Swiss Profile Trust](https://swiyu-admin-ch.github.io/specifications/swiss-profile-trust/), version 1.0, draft): an ecosystem actor **MUST** validate the trust relationship; an actor **MUST** decline a trust relationship for which the evaluation derives gucTM without gucaTM; an actor **SHOULD** decline one without viTM; and the **wallet MAY** decline, during verification, one without caTM or without tvTM.
 
 ~ Does not imply: a derived marker indicates only the property defined for that marker and does not establish additional properties. viTM does not establish authorisation for a governed use case. gucaTM does not establish the factual truth of credential claims. A marker does not by itself oblige a relying party to accept a transaction unless the applicable specification or policy requires that result.
 
@@ -18,7 +18,7 @@
 
 ~ Language equivalents:
 
-~ [DE] **Vertrauensmerkmal** — in der Praxis wird meist **Trust Marker** verwendet
+~ [DE] **Vertrauensmerkmal**; in der Praxis wird meist **Trust Marker** verwendet
 
 ~ [FR] **marqueur de confiance**
 

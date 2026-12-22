@@ -23,9 +23,9 @@ recorded decision process.
 |---|---|---|---|
 | **When** | The ToIP definition is complete and sufficient as-is | ToIP has a good base, but Swiss law or the swiyu context adds meaning | Defined by Swiss law (e.g., BGEID, ZertES), swiyu-specific, or no ToIP equivalent |
 | **Artifact** | One-line `[[tref: toip-glossary, term, DE, FR, IT]]` | Local `[[def:]]` + body + `[[xref: toip-glossary, term]]` | Local `[[def:]]` + cited legal/primary source; `[[xref:]]` to nearest ToIP concept if one exists |
-| **What is reviewed** | Alias correctness only | The Swiss delta — what we add and why | The full definition |
+| **What is reviewed** | Alias correctness only | The Swiss delta: what we add and why | The full definition |
 | **Review depth** | Light; batchable (10–20 terms per PR) | Standard editorial review | Deepest; legal review required where statutory wording is involved |
-| **Drift handling** | Automatic — tref diff badges; weekly xref workflow surfaces upstream changes for re-approval | Tooltip content updates; the local definition is ours | None needed |
+| **Drift handling** | Automatic: tref diff badges; weekly xref workflow surfaces upstream changes for re-approval | Tooltip content updates; the local definition is ours | None needed |
 
 Authoring conventions (file format, alias order, language-equivalents section)
 are specified in the contribution guide rendered at the end of the glossary
@@ -40,7 +40,7 @@ authority from one into another:
 |---|---|---|
 | **ToIP Main Glossary** | The international reference vocabulary | The ToIP relation line (`[[tref:]]` / `[[xref:]]` / "no equivalent term") per the three-tier rule |
 | **Swiss law and the Swiss Profiles** (BGEID, swiyu specifications, Trust Protocol) | What is normative **in the swiyu ecosystem** | The only admissible source for swiyu-context statements, MUST/SHOULD/MAY wording included |
-| **eIDAS 2 / EU ARF** (Regulation (EU) 2024/1183, EUDI ARF) | The EU framework | Interoperability mapping only — a clearly labelled EU-side comparison (e.g. "Relation to eIDAS/ARF: …"), never a definition source for a swiyu term |
+| **eIDAS 2 / EU ARF** (Regulation (EU) 2024/1183, EUDI ARF) | The EU framework | Interoperability mapping only: a clearly labelled EU-side comparison (e.g. "Relation to eIDAS/ARF: …"), never a definition source for a swiyu term |
 
 [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md), section 8, applies the same
 separation to all DIDAS repositories. For glossary entries the rules below are
@@ -52,7 +52,7 @@ Rules that follow:
    (e.g. an ARF concept such as *Wallet Unit*, or a ToIP definition) never
    becomes a swiyu statement by proximity. If an entry states what holds in
    the swiyu ecosystem, its source is a Swiss Profile, the Trust Protocol or
-   Swiss law — nothing else.
+   Swiss law, and nothing else.
 2. **Mappings are explicit and classified.** Where two spaces name
    corresponding concepts (elektronischer Nachweis ↔ EAA; trust registry ↔
    ToIP trust-registry), the entry records the correspondence and classifies
@@ -72,15 +72,15 @@ Rules that follow:
 
 ## Roles
 
-- **Community** — anyone may propose a new term or a change via the issue
+- **Community**: anyone may propose a new term or a change via the issue
   forms. Proposals must state sources and answer the ToIP check.
-- **Glossary editors** (`@DIDAS-swiss/glossary-editors`) — make tier rulings,
+- **Glossary editors** (`@DIDAS-swiss/glossary-editors`): make tier rulings,
   review and approve term PRs, run the ToIP federation review. Defined as code
   owners for `spec/terms-definitions/`.
-- **Legal reviewers** — second required review for terms whose definitions
+- **Legal reviewers**: second required review for terms whose definitions
   carry statutory wording (BGEID, ZertES, LSIE). Requested via the
   `legal-review` label.
-- **Maintainers** — repository administration, releases, tooling.
+- **Maintainers**: repository administration, releases, tooling.
 
 ## Workflow A — community proposals
 
@@ -106,7 +106,7 @@ batches of pending terms, record a decision per term (`adopt` / `extend` /
 `own` / `skip`), and submit each batch as one PR:
 
 - **adopt** decisions are implemented directly in the batch PR (one-line tref
-  files — cheap to review).
+  files, which are cheap to review).
 - **extend** and **own** decisions exit into Workflow A as term-proposal
   issues, because they require definition-writing, not just a federation
   decision.
