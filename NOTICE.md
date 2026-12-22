@@ -13,7 +13,7 @@ source inline (`~ Source: …` or a supporting-definitions block).
 | [ToIP Main Glossary](https://glossary.trustoverip.org/) ([trustoverip/ctwg-main-glossary](https://github.com/trustoverip/ctwg-main-glossary)) | [OWFa 1.0](https://github.com/trustoverip/ctwg-main-glossary/blob/main/LICENSE.md) (Open Web Foundation Final Specification Agreement) | All `[[xref:]]`/`[[tref:]]` transclusions and quoted ToIP supporting definitions |
 | [W3C Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/) | [W3C Software and Document License](https://www.w3.org/copyright/software-license/) | Quoted supporting definitions (`[W3C VC]`) |
 | [eSSIF-Lab Glossary](https://essif-lab.github.io/framework/docs/essifLab-glossary) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Quoted supporting definitions (`[eSSIF-Lab]`) |
-| [Wikipedia](https://en.wikipedia.org/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — **share-alike** | `minute-of-agreement` (see below) |
+| [Wikipedia](https://en.wikipedia.org/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), share-alike | `minute-of-agreement` (see below) |
 | Chartered Governance Institute (Australia; UK & Ireland) | Quoted with attribution as short excerpts | `governance` supporting definitions |
 | Mark Greeven, IMD | Adapted with attribution | `ecosystem` first paragraph |
 | [swiyu-admin-ch specifications](https://swiyu-admin-ch.github.io/specifications/) | Published by the Swiss Confederation; referenced with attribution | swiyu-context paragraphs (see `federation/swiyu-refs.md`) |
@@ -28,7 +28,7 @@ source inline (`~ Source: …` or a supporting-definitions block).
   Reusers of that single entry must comply with the share-alike condition.
   If the editorial team prefers a uniform CC BY 4.0 glossary, that entry
   should be rewritten from primary sources (e.g. mygov.scot / Registers of
-  Scotland) — tracked as an editorial follow-up.
+  Scotland). This is tracked as an editorial follow-up.
 
 ## Alignment with ToIP
 

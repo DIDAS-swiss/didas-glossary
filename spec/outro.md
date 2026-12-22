@@ -123,11 +123,11 @@ authority to another (the policy is in
 "Normative scope separation"). In practice, when writing a term:
 
 - **A swiyu-context statement cites a Swiss source.** Anything the entry says
-  about the swiyu ecosystem — behaviour, requirements, MUST/SHOULD/MAY — comes
+  about the swiyu ecosystem (behaviour, requirements, MUST/SHOULD/MAY) comes
   from a Swiss Profile, the Trust Protocol or Swiss law (BGEID), with the
   specific section named. No other source can carry such a statement.
 - **ToIP appears on the relation line.** The term's relationship to the ToIP
-  Main Glossary lives in the ToIP relation line described above — nowhere
+  Main Glossary lives in the ToIP relation line described above and nowhere
   else, and a ToIP definition never substitutes for a Swiss source.
 - **eIDAS 2 / EU ARF appears as a labelled comparison only.** Where the EU
   framework names a corresponding concept, record the mapping as its own line,
@@ -140,8 +140,8 @@ authority to another (the policy is in
   not make eIDAS or ARF requirements applicable in the swiyu context.
   ```
 
-  Classify the relationship explicitly — same label does not mean same
-  concept — and keep the does-not-imply sentence: it is what stops the
+  Classify the relationship explicitly, since the same label does not mean the same
+  concept, and keep the does-not-imply sentence: it is what stops the
   mapping from becoming a silent import. Ruled and candidate mappings are
   aggregated in
   the [EU-CH Interoperability Mapping section](#eu-ch-interoperability-mapping) of this glossary (`spec/eu-mapping.md`);
@@ -186,9 +186,9 @@ of repeating it.
 
 ## Further Resources
 
-- [DIDAS — Digital Identity & Data Sovereignty Association](https://www.didas.swiss/)
-- [swiyu Trust Infrastructure](https://github.com/swiyu-admin-ch) — the Swiss federal trust infrastructure for digital credentials
-- [Trust over IP Foundation Glossary](https://glossary.trustoverip.org/) — the international reference glossary this project aligns with
-- [IETF SD-JWT VC](https://www.ietf.org/archive/id/draft-ietf-oauth-sd-jwt-vc-15.html) (draft 15, the version `swiss-profile-vc:1.0.0` references) — the credential format used in the swiyu ecosystem, as profiled by the [Swiss Profile VC](https://swiyu-admin-ch.github.io/specifications/swiss-profile-vc/)
-- [W3C Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/) — conceptual reference for verifiable-credential terminology; not a supported format in the Swiss Profile
-- **BGEID** — Bundesgesetz über den elektronischen Identitätsnachweis und andere elektronische Nachweise (E-ID-Gesetz) of 20 December 2024, BBl 2025 20, published on [fedlex.admin.ch](https://www.fedlex.admin.ch/) (Federal Act on Electronic Proof of Identity and Other Electronic Credentials). Governs the federal trust infrastructure and the e-ID
+- [DIDAS: Digital Identity & Data Sovereignty Association](https://www.didas.swiss/)
+- [swiyu Trust Infrastructure](https://github.com/swiyu-admin-ch): the Swiss federal trust infrastructure for digital credentials
+- [Trust over IP Foundation Glossary](https://glossary.trustoverip.org/): the international reference glossary this project aligns with
+- [IETF SD-JWT VC](https://www.ietf.org/archive/id/draft-ietf-oauth-sd-jwt-vc-15.html) (draft 15, the version `swiss-profile-vc:1.0.0` references): the credential format used in the swiyu ecosystem, as profiled by the [Swiss Profile VC](https://swiyu-admin-ch.github.io/specifications/swiss-profile-vc/)
+- [W3C Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/): conceptual reference for verifiable-credential terminology; not a supported format in the Swiss Profile
+- **BGEID**: Bundesgesetz über den elektronischen Identitätsnachweis und andere elektronische Nachweise (E-ID-Gesetz) of 20 December 2024, BBl 2025 20, published on [fedlex.admin.ch](https://www.fedlex.admin.ch/) (Federal Act on Electronic Proof of Identity and Other Electronic Credentials). Governs the federal trust infrastructure and the e-ID
