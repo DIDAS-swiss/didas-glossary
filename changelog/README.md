@@ -27,3 +27,4 @@ To document a change, add a new dated file here as part of the same pull request
 - [2026-12-22: Scheduled refresh of the ToIP definitions works again](2026-12-22-xrefs-refresh.md)
 - [2026-12-22: Trust list and authorisation statements](2026-12-22-trust-list-statements.md)
 - [2026-12-22: decentralized identifier (DID)](2026-12-22-decentralized-identifier.md)
+- [2026-12-22: Pull request template](2026-12-22-pr-template.md)
