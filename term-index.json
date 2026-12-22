@@ -1,6 +1,7 @@
 [
   "terms-definitions/ambition-level.md",
   "terms-definitions/base-registry.md",
+  "terms-definitions/batch-issuance.md",
   "terms-definitions/beta-id.md",
   "terms-definitions/claim.md",
   "terms-definitions/credential.md",
@@ -31,6 +32,7 @@
   "terms-definitions/trust-marker.md",
   "terms-definitions/trust-protocol.md",
   "terms-definitions/trust-statement.md",
+  "terms-definitions/unlinkability.md",
   "terms-definitions/vct.md",
   "terms-definitions/verifiable-credential.md",
   "terms-definitions/verifier.md",

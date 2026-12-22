@@ -104,11 +104,11 @@ Term count: 543 (snapshot of upstream `main`; regenerate the list when upstream 
 | `connection` | connection | pending | | |  |
 | `consent-management` | consent-management | pending | | |  |
 | `content-authenticity-initiative` | content-authenticity-initiative | pending | | |  |
-| `contextual-linkability` | contextual-linkability | pending | | |  |
+| `contextual-linkability` | contextual-linkability | referenced | | danielsaeuberli | nearest concept for [unlinkability.md](../spec/terms-definitions/unlinkability.md) (linking through context), related but not equivalent |
 | `control-authority` | control-authority | pending | | |  |
 | `controlled-document` | controlled-document | pending | | |  |
 | `controller` | controller | pending | | |  |
-| `correlation-privacy` | correlation-privacy | pending | | |  |
+| `correlation-privacy` | correlation-privacy | referenced | | danielsaeuberli | nearest concept for [unlinkability.md](../spec/terms-definitions/unlinkability.md), related but not equivalent |
 | `counterparty` | counterparty | pending | | |  |
 | `credential-family` | credential-family | pending | | |  |
 | `credential-governance-framework` | credential-governance-framework | pending | | |  |
@@ -254,7 +254,7 @@ Term count: 543 (snapshot of upstream `main`; regenerate the list when upstream 
 | `ip-address` | ip-address | pending | | |  |
 | `ip` | ip | pending | | |  |
 | `issuance-request` | issuance-request | pending | | |  |
-| `issuance` | issuance | pending | | |  |
+| `issuance` | issuance | referenced | | danielsaeuberli | nearest concept for [batch-issuance.md](../spec/terms-definitions/batch-issuance.md), related but not equivalent |
 | `issuer` | issuer | extend | Aussteller / émetteur / emittente | danielsaeuberli | [issuer.md](../spec/terms-definitions/issuer.md) |
 | `jurisdiction` | jurisdiction | pending | | |  |
 | `kate` | kate | pending | | |  |

@@ -25,3 +25,4 @@ To document a change, add a new dated file here as part of the same pull request
 - [2026-12-21: Introduction, purpose and scope](2026-12-21-intro-purpose-scope.md)
 - [2026-12-21: ecosystem, general business sense quoted from its source](2026-12-21-ecosystem-greeven.md)
 - [2026-12-22: Scheduled refresh of the ToIP definitions works again](2026-12-22-xrefs-refresh.md)
+- [2026-12-22: Unlinkability and batch issuance](2026-12-22-unlinkability-terms.md)
