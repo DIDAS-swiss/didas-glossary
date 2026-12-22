@@ -135,7 +135,7 @@ Term count: 543 (snapshot of upstream `main`; regenerate the list when upstream 
 | `data` | data | pending | | |  |
 | `datagram` | datagram | pending | | |  |
 | `dead-drop` | dead-drop | pending | | |  |
-| `decentralized-identifier` | decentralized-identifier | pending | | |  |
+| `decentralized-identifier` | decentralized-identifier | extend | DID / DID / DID | danielsaeuberli | [decentralized-identifier.md](../spec/terms-definitions/decentralized-identifier.md) |
 | `decentralized-identity-foundation` | decentralized-identity-foundation | pending | | |  |
 | `decentralized-identity` | decentralized-identity | pending | | |  |
 | `decentralized-key-management-infrastructure` | decentralized-key-management-infrastructure | pending | | |  |
