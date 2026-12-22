@@ -1,4 +1,4 @@
-# ToIP Main Glossary — Federation Review
+# ToIP Main Glossary: Federation Review
 
 Term-by-term review of the [Trust over IP Main Glossary](https://glossary.trustoverip.org/)
 ([source repo](https://github.com/trustoverip/ctwg-main-glossary)) for federation into the
@@ -9,11 +9,11 @@ implements a decision.
 
 1. Pick a batch of `pending` terms (10–20).
 2. For each, decide per the three-tier rule in [GOVERNANCE.md](../GOVERNANCE.md):
-   - **adopt** (Tier 1) — ToIP definition is sufficient: add a one-line
+   - **adopt** (Tier 1): ToIP definition is sufficient; add a one-line
      `[[tref: toip-glossary, <term>, <DE>, <FR>, <IT>]]` term file in the same PR
-   - **extend** (Tier 2) — needs Swiss/swiyu context: open a term-proposal issue
-   - **own** (Tier 3) — Swiss law or DIDAS-specific meaning prevails: open a term-proposal issue
-   - **skip** — not relevant to the DIDAS/swiyu scope
+   - **extend** (Tier 2): needs Swiss/swiyu context; open a term-proposal issue
+   - **own** (Tier 3): Swiss law or DIDAS-specific meaning prevails; open a term-proposal issue
+   - **skip**: not relevant to the DIDAS/swiyu scope
 3. Fill in `Decision`, `DE/FR/IT aliases` (for adopt), `Reviewer`, and the local file link.
 4. Submit the batch as one PR; editorial approval merges it.
 
@@ -223,7 +223,7 @@ Term count: 543 (snapshot of upstream `main`; regenerate the list when upstream 
 | `hardware-security-module` | hardware-security-module | pending | | |  |
 | `hash-function` | hash-function | pending | | |  |
 | `hash` | hash | pending | | |  |
-| `holder-binding` | holder-binding | own | Holder Binding / liaison au titulaire / vincolo al titolare | danielsaeuberli | [holder-binding.md](../spec/terms-definitions/holder-binding.md) — related but not equivalent (ToIP: holder↔wallet; Swiss Profiles: credential↔key) |
+| `holder-binding` | holder-binding | own | Holder Binding / liaison au titulaire / vincolo al titolare | danielsaeuberli | [holder-binding.md](../spec/terms-definitions/holder-binding.md); related but not equivalent (ToIP: holder↔wallet; Swiss Profiles: credential↔key) |
 | `holder` | holder | pending | | |  |
 | `host` | host | pending | | |  |
 | `hourglass-model` | hourglass-model | pending | | |  |

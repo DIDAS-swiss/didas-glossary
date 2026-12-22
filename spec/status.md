@@ -1,12 +1,12 @@
 ## Status
 
-**Specification Status:** Living Document — continuously maintained by the DIDAS community. Changes are proposed via GitHub issues, reviewed by the glossary editors, and published automatically on merge.
+**Specification Status:** Living Document, continuously maintained by the DIDAS community. Changes are proposed via GitHub issues, reviewed by the glossary editors, and published automatically on merge.
 
 **Latest published version:** [didas-swiss.github.io/didas-glossary](https://didas-swiss.github.io/didas-glossary/)
 
 **Editors:**
 
-- [DIDAS Glossary Editors](https://github.com/orgs/DIDAS-swiss/teams/glossary-editors), [DIDAS — Digital Identity and Data Sovereignty Association](https://www.didas.swiss/)
+- [DIDAS Glossary Editors](https://github.com/orgs/DIDAS-swiss/teams/glossary-editors), [DIDAS: Digital Identity and Data Sovereignty Association](https://www.didas.swiss/)
 
 **Participate:**
 

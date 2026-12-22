@@ -12,8 +12,8 @@
 
 ~ Language equivalents:
 
-~ [DE] **qualifizierte elektronische Attributsbescheinigung** *(proposed — verify against the German language version of Regulation (EU) 2024/1183)*
+~ [DE] **qualifizierte elektronische Attributsbescheinigung** *(proposed; verify against the German language version of Regulation (EU) 2024/1183)*
 
-~ [FR] **attestation électronique qualifiée d'attributs** *(proposed — verify against the French language version)*
+~ [FR] **attestation électronique qualifiée d'attributs** *(proposed; verify against the French language version)*
 
-~ [IT] **attestato elettronico qualificato di attributi** *(proposed — verify against the Italian language version)*
+~ [IT] **attestato elettronico qualificato di attributi** *(proposed; verify against the Italian language version)*
